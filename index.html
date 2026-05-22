@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Judging App</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 min-h-screen flex justify-center items-center">
+
+<div
+class="bg-white
+border-4 border-blue-300
+shadow-[0_0_60px_rgba(59,130,246,0.35)]
+rounded-3xl
+p-10
+w-full
+max-w-5xl
+hover:shadow-[0_0_80px_rgba(59,130,246,0.6)]
+hover:scale-[1.02]
+transition
+duration-500"
+>
+<h1
+class="text-5xl font-bold text-center mb-10 text-black">
+Judging App
+</h1>
+<div class="flex flex-col md:flex-row gap-4 mb-10">
+<input
+type="text"
+id="name"
+placeholder="Enter participant name"
+class="border
+border-gray-300
+rounded-xl
+px-5
+py-4
+w-full
+focus:outline-none
+focus:ring-4
+focus:ring-blue-300
+
+shadow-md
+transition"
+>
+
+<input
+type="number"
+id="score"
+placeholder="Enter score out of 10"
+class="border
+border-gray-300
+rounded-xl
+px-5
+py-4
+w-full
+focus:outline-none
+focus:ring-4
+focus:ring-blue-300
+shadow-md
+transition"
+>
+<button
+id="addBtn"
+class="bg-blue-600
+text-white
+px-8
+py-4
+rounded-xl
+hover:bg-blue-700
+hover:scale-105
+shadow-xl
+transition"
+>
+Add Participant
+
+</button>
+
+</div>
+<table
+
+class="w-full
+border-collapse
+overflow-hidden
+rounded-2xl
+shadow-lg"
+>
+
+<thead>
+<tr class="bg-blue-100">
+<th
+class="border border-gray-300 px-4 py-4 text-xl">
+Rank
+</th>
+<th
+class="border border-gray-300 px-4 py-4 text-xl">
+Name
+</th>
+<th class="border border-gray-300 px-4 py-4 text-xl">
+Score
+</th>
+</tr>
+</thead>
+<tbody id="leaderboard" class="bg-white">
+</tbody>
+</table>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
